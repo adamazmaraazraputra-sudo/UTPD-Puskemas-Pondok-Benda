@@ -1,0 +1,6 @@
+{
+  "name": "UPTD Puskesmas Pondok Benda",
+  "description": "Website Resmi UPTD Puskesmas Pondok Benda, Kota Tangerang Selatan. Pelayanan kesehatan masyarakat yang bermutu, adil, terjangkau, dan mandiri.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
